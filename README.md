@@ -86,3 +86,18 @@ cat("Test MSE (glmnet default):", mse_default, "\n")
 
 ```
 
+## Reproducibility materials for the paper
+
+The code, the generated summary dataset (used to train glmnet-MLP), the trained
+network and the raw simulation outputs behind all figures and tables of the paper
+
+> Muroya, S. and Hirose, K. Data-driven configuration tuning of `glmnet` for
+> balancing accuracy and computational efficiency.
+
+are available in a separate repository:
+<https://github.com/Shuhei-Muroya/glmnetconf-paper>
+
+The trained network shipped with this package (`inst/extdata/model_params_glmnet/`)
+is identical to the one in that repository (`02_glmnet_mlp/results/eig10/`).
+The results in the paper were obtained with glmnetconf 1.0.3.
+
