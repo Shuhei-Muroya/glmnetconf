@@ -23,7 +23,9 @@ tune_configuration<- function(X, size = 1000, T_hope = 20, seed=1,message = TRUE
 
   # random sampling of configuration for glmnet
   set.seed(seed)
-  nlambda <- runif(size, 100, 2*p)
+  nlambda_min <- 100
+  nlambda_max <- max(nlambda_min, 1.5 * p)
+  nlambda <- round(runif(size, nlambda_min, nlambda_max))
   log_thresh <- runif(size, log(1e-9), log(1e-7))
   thresh <- exp(log_thresh)
   x_input_matrix <- cbind(x_input_matrix, nlambda, thresh)

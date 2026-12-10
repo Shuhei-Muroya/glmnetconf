@@ -86,13 +86,13 @@ arma::vec myNN_glmnet_cpp(arma::vec x_input) {
 
   // ネットワークの計算
   arma::vec y1 = b0 + W0 * x_scaled;
-  arma::vec z1 = applySwish(y1);
+  arma::vec z1 = arma::tanh(y1);
 
   arma::vec y2 = b1 + W1 * z1;
-  arma::vec z2 = applySwish(y2);
+  arma::vec z2 = arma::tanh(y2);
 
   arma::vec y3 = b2 + W2 * z2;
-  arma::vec z3 = applySwish(y3);
+  arma::vec z3 = arma::tanh(y3);
 
   arma::vec y4 = b3 + W3 * z3;
 
